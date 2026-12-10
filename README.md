@@ -147,7 +147,7 @@ ________________________________________
 
 <img width="553" height="210" alt="Screenshot 2026-12-10 095726" src="https://github.com/user-attachments/assets/725336aa-4d9d-497b-a96c-0529346acd0d" />
 
-<img width="553" height="210" alt="Screenshot 2026-12-10 095726" src="https://github.com/user-attachments/assets/6253366f-4b63-4c5e-96ba-1d032deae5ab" />
+<img width="768" height="656" alt="Screenshot 2026-12-10 100908" src="https://github.com/user-attachments/assets/20073029-a9d9-4a9a-8a92-d20aa2182414" />
 
 <img width="632" height="701" alt="Screenshot 2026-12-10 101030" src="https://github.com/user-attachments/assets/b7d41f1e-2c50-4caf-bd85-d456b9614142" />
 
