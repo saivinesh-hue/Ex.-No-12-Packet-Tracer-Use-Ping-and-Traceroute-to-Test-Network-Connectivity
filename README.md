@@ -17,6 +17,9 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 ↔ R3 with PCs PC1–PC4 connected.)<br>
+
+<img width="757" height="353" alt="Screenshot 2026-12-10 095252" src="https://github.com/user-attachments/assets/307571b1-b552-4205-9a28-5fd4b9ead07b" />
+
 ________________________________________<br>
 Addressing Table<br>
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -119,8 +122,37 @@ show ipv6 interface brief	Verify IPv6 interface status<br>
 ________________________________________
 # Output (Attach Screenshots)
 • Command outputs (ipconfig, ipv6config, ping, tracert) for PCs.<br>
+
+<img width="808" height="777" alt="Screenshot 2026-12-10 095350" src="https://github.com/user-attachments/assets/df977198-3aa4-4a2f-89b9-540a9eaf94a0" />
+
+<img width="647" height="552" alt="Screenshot 2026-12-10 095417" src="https://github.com/user-attachments/assets/43f46ac5-0cdc-4ce1-87e8-cdd6e55eccd9" />
+
+<img width="682" height="397" alt="Screenshot 2026-12-10 095433" src="https://github.com/user-attachments/assets/fcb4275d-cf6e-4dfd-8d18-50899e36abb0" />
+
+<img width="676" height="377" alt="Screenshot 2026-12-10 095445" src="https://github.com/user-attachments/assets/5701193a-4c0f-4960-8692-6e34e9af4327" />
+
+<img width="747" height="797" alt="Screenshot 2026-12-10 095507" src="https://github.com/user-attachments/assets/bd682b9f-eab0-4252-b1ce-9bf9aa39cf09" />
+
+<img width="630" height="480" alt="Screenshot 2026-12-10 095553" src="https://github.com/user-attachments/assets/2feac054-f82c-4135-86d7-2062272d2110" />
+
 • Router interface and routing tables.<br>
+
+<img width="1337" height="736" alt="image" src="https://github.com/user-attachments/assets/5e55df39-1488-452a-ba74-f1b5a2d5af99" />
+
+<img width="1242" height="832" alt="image" src="https://github.com/user-attachments/assets/8a385f20-765c-4d58-a54c-d8f10acf3c3b" />
+
+<img width="978" height="1024" alt="image" src="https://github.com/user-attachments/assets/de36054c-9ef6-4d10-ac35-cad9b9ba123c" />
+
 • Successful ping results after fixes.<br>
+
+<img width="553" height="210" alt="Screenshot 2026-12-10 095726" src="https://github.com/user-attachments/assets/725336aa-4d9d-497b-a96c-0529346acd0d" />
+
+<img width="553" height="210" alt="Screenshot 2026-12-10 095726" src="https://github.com/user-attachments/assets/6253366f-4b63-4c5e-96ba-1d032deae5ab" />
+
+<img width="632" height="701" alt="Screenshot 2026-12-10 101030" src="https://github.com/user-attachments/assets/b7d41f1e-2c50-4caf-bd85-d456b9614142" />
+
+<img width="922" height="705" alt="Screenshot 2026-12-10 101145" src="https://github.com/user-attachments/assets/cba3c4e0-39e5-46cf-ac23-799b84ff567a" />
+
 ________________________________________<br>
 # Result
 IPv4 and IPv6 connectivity issues were diagnosed and resolved using ping and tracert commands. Routers and PCs achieved full dual-stack communication after correcting configuration errors, confirming network restoration and routing accuracy.<br>
